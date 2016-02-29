@@ -1,0 +1,1 @@
+Equipe de alto nível, mesclada com profissionais com vivência e domínio dos conhecimentos inerentes às diversas áreas que compoem a área comercial de empresas de saneamento, e profissionais especialistas nas mais modernas tecnologias e metodologias de desenvolvimento de sistemas em uso atualmente no mercado.Conheça mais sobre a CONSENSO acesse www.consensotec.com.br
